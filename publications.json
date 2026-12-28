@@ -224,7 +224,9 @@
     "venue": "IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conf. (IEMCON)",
     "booktitle": "IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conf. (IEMCON)",
     "pages": "1--5",
-    "address": "Vancouver, Canada"
+    "address": "Vancouver, Canada",
+    "url": "https://ieeexplore.ieee.org/abstract/document/7746318",
+    "abstract": "In this paper, the electrical characteristics of a Solar PV Cell have been simulated and discussed in detail. The mathematical model of a single solar cell is designed in MATLAB/Simulink environment and the I-V, P-V characteristics have been studied analytically. The impact of ambient temperature and irradiance on the I-V, P-V characteristics have been also simulated for a practical 50WP solar PV module."
   },
   {
     "id": "AP-BKD-NM-AB:16",
@@ -240,6 +242,8 @@
     "venue": "IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conf. (IEMCON)",
     "booktitle": "IEEE 7th Annual Information Technology, Electronics and Mobile Communication Conf. (IEMCON)",
     "pages": "1--6",
-    "address": "Vancouver, Canada"
+    "address": "Vancouver, Canada",
+    "url": "https://ieeexplore.ieee.org/abstract/document/7746319",
+    "abstract": "This paper deals with modelling of a stand-alone solar PV system with MPPT (Maximum Power Point Tracking) algorithm to enhance its efficiency for a dedicated load pattern. The Perturb & Observe (P&O) algorithm has been used to track the maximum power operating point of 80WP stand-alone Solar PV system. Here the DC-DC Boost converter has been designed as a Power conditioning unit for controlling the operating point of the PV source to achieve the MPP that enhances overall system efficiency."
   }
 ]
